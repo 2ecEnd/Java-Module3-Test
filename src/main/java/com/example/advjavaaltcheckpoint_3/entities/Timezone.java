@@ -1,0 +1,19 @@
+package com.example.advjavaaltcheckpoint_3.entities;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Embeddable;
+import lombok.*;
+
+@Getter
+@Setter
+@Embeddable
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class Timezone {
+
+    @Column(name = "tz_offset")
+    private String offset;
+
+    private String description;
+}

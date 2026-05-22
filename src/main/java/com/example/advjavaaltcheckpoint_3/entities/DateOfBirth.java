@@ -12,8 +12,6 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 @Builder
 public class DateOfBirth {
-
     private LocalDateTime date;
-
     private Integer age;
 }

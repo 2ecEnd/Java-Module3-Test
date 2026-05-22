@@ -10,8 +10,6 @@ import lombok.*;
 @AllArgsConstructor
 @Builder
 public class Street {
-
     private Integer number;
-
     private String name;
 }

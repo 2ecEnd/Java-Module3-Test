@@ -10,8 +10,6 @@ import lombok.*;
 @AllArgsConstructor
 @Builder
 public class Coordinates {
-
     private Double latitude;
-
     private Double longitude;
 }

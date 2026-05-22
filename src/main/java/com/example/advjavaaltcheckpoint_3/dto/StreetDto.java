@@ -7,8 +7,6 @@ import lombok.*;
 @AllArgsConstructor
 @Builder
 public class StreetDto {
-
     private Integer number;
-
     private String name;
 }

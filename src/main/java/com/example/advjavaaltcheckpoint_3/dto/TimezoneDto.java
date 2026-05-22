@@ -7,8 +7,6 @@ import lombok.*;
 @AllArgsConstructor
 @Builder
 public class TimezoneDto {
-
     private String offset;
-
     private String description;
 }

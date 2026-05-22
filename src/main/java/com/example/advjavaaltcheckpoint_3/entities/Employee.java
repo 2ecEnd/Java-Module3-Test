@@ -14,7 +14,6 @@ import java.util.UUID;
 @AllArgsConstructor
 @Builder
 public class Employee {
-
     @Id
     @GeneratedValue(strategy = GenerationType.SEQUENCE)
     private UUID id;

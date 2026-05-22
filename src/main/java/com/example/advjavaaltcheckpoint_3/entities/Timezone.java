@@ -11,7 +11,6 @@ import lombok.*;
 @AllArgsConstructor
 @Builder
 public class Timezone {
-
     @Column(name = "tz_offset")
     private String offset;
 

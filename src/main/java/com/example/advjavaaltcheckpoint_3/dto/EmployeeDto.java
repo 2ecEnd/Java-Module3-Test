@@ -10,18 +10,11 @@ import java.util.UUID;
 @AllArgsConstructor
 @Builder
 public class EmployeeDto {
-
     private UUID id;
-
     private Gender gender;
-
     private NameDto name;
-
     private LocationDto location;
-
     private String email;
-
     private LoginDto login;
-
     private DateOfBirthDto dateOfBirth;
 }

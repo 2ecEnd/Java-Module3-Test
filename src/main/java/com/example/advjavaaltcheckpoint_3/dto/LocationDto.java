@@ -8,16 +8,10 @@ import lombok.*;
 @Builder
 public class LocationDto {
     private StreetDto street;
-
     private String city;
-
     private String state;
-
     private String country;
-
     private String postcode;
-
     private CoordinatesDto coordinates;
-
     private TimezoneDto timezone;
 }

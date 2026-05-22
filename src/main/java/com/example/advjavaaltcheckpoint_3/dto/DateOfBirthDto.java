@@ -9,8 +9,6 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 @Builder
 public class DateOfBirthDto {
-
     private LocalDateTime date;
-
     private Integer age;
 }

@@ -25,7 +25,7 @@ public class EmployeeController {
     }
 
     @GetMapping("/employee/{id}")
-    public ResponseEntity<ApiResponse<EmployeeDto>> getEntity(@PathVariable UUID request) {
+    public ResponseEntity<ApiResponse<EmployeeDto>> getEntity(@PathVariable(name = "id") UUID request) {
         EmployeeDto employee = employeeService.getEmployee(request);
         return ResponseEntity
                 .status(HttpStatus.OK)

@@ -1,4 +1,4 @@
-package com.example.advjavaaltcheckpoint_3.entities;
+package com.example.advjavaaltcheckpoint_3.entities.employee;
 
 import com.example.advjavaaltcheckpoint_3.enums.Gender;
 import jakarta.persistence.*;

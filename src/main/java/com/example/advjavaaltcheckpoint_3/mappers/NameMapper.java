@@ -1,7 +1,7 @@
 package com.example.advjavaaltcheckpoint_3.mappers;
 
-import com.example.advjavaaltcheckpoint_3.dto.NameDto;
-import com.example.advjavaaltcheckpoint_3.entities.Name;
+import com.example.advjavaaltcheckpoint_3.dto.employee.NameDto;
+import com.example.advjavaaltcheckpoint_3.entities.employee.Name;
 import org.mapstruct.Mapper;
 
 @Mapper(componentModel = "spring")

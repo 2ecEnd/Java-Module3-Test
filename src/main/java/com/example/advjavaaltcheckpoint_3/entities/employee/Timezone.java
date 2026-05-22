@@ -1,4 +1,4 @@
-package com.example.advjavaaltcheckpoint_3.entities;
+package com.example.advjavaaltcheckpoint_3.entities.employee;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Embeddable;

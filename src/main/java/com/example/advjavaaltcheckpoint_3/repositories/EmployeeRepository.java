@@ -1,7 +1,7 @@
 package com.example.advjavaaltcheckpoint_3.repositories;
 
-import com.example.advjavaaltcheckpoint_3.entities.Employee;
-import com.example.advjavaaltcheckpoint_3.entities.Name;
+import com.example.advjavaaltcheckpoint_3.entities.employee.Employee;
+import com.example.advjavaaltcheckpoint_3.entities.employee.Name;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

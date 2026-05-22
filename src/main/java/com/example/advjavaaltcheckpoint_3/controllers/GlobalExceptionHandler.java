@@ -1,7 +1,7 @@
 package com.example.advjavaaltcheckpoint_3.controllers;
 
-import com.example.advjavaaltcheckpoint_3.dto.ApiResponse;
-import com.example.advjavaaltcheckpoint_3.dto.ErrorMessage;
+import com.example.advjavaaltcheckpoint_3.dto.employee.ApiResponse;
+import com.example.advjavaaltcheckpoint_3.dto.employee.ErrorMessage;
 import com.example.advjavaaltcheckpoint_3.exceptions.EntityAlreadyExistsException;
 import com.example.advjavaaltcheckpoint_3.exceptions.EntityNotFoundException;
 import org.springframework.http.HttpStatus;

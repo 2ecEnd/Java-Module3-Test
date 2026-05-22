@@ -1,9 +1,10 @@
 package com.example.advjavaaltcheckpoint_3.controllers;
 
-import com.example.advjavaaltcheckpoint_3.dto.ApiResponse;
-import com.example.advjavaaltcheckpoint_3.dto.EmployeeCreateRequest;
-import com.example.advjavaaltcheckpoint_3.dto.EmployeeDto;
+import com.example.advjavaaltcheckpoint_3.dto.employee.ApiResponse;
+import com.example.advjavaaltcheckpoint_3.dto.employee.EmployeeCreateRequest;
+import com.example.advjavaaltcheckpoint_3.dto.employee.EmployeeDto;
 import com.example.advjavaaltcheckpoint_3.services.EmployeeService;
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -17,7 +18,7 @@ public class EmployeeController {
     private final EmployeeService employeeService;
 
     @PostMapping("/employee")
-    public ResponseEntity<ApiResponse<UUID>> createEntity(@RequestBody EmployeeCreateRequest request) {
+    public ResponseEntity<ApiResponse<UUID>> createEntity(@RequestBody @Valid EmployeeCreateRequest request) {
         UUID created = employeeService.createEmployee(request);
         return ResponseEntity
                 .status(HttpStatus.CREATED)

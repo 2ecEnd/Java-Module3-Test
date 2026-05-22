@@ -1,4 +1,4 @@
-package com.example.advjavaaltcheckpoint_3.dto;
+package com.example.advjavaaltcheckpoint_3.dto.employee;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;

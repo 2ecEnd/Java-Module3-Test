@@ -1,8 +1,8 @@
 package com.example.advjavaaltcheckpoint_3.mappers;
 
-import com.example.advjavaaltcheckpoint_3.dto.EmployeeCreateRequest;
-import com.example.advjavaaltcheckpoint_3.dto.EmployeeDto;
-import com.example.advjavaaltcheckpoint_3.entities.Employee;
+import com.example.advjavaaltcheckpoint_3.dto.employee.EmployeeCreateRequest;
+import com.example.advjavaaltcheckpoint_3.dto.employee.EmployeeDto;
+import com.example.advjavaaltcheckpoint_3.entities.employee.Employee;
 import com.example.advjavaaltcheckpoint_3.enums.Gender;
 import org.mapstruct.Mapper;
 

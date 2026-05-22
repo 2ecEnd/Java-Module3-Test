@@ -1,5 +1,7 @@
 package com.example.advjavaaltcheckpoint_3.dto.employee;
 
+import jakarta.validation.constraints.Min;
+import jakarta.validation.constraints.NotNull;
 import lombok.*;
 
 import java.time.LocalDateTime;
@@ -9,6 +11,10 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 @Builder
 public class DateOfBirthDto {
+    @NotNull
     private LocalDateTime date;
+
+    @NotNull
+    @Min(0)
     private Integer age;
 }

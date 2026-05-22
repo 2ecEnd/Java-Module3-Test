@@ -1,6 +1,6 @@
 package com.example.advjavaaltcheckpoint_3.controllers;
 
-import com.example.advjavaaltcheckpoint_3.dto.employee.ApiResponse;
+import com.example.advjavaaltcheckpoint_3.dto.ApiResponse;
 import com.example.advjavaaltcheckpoint_3.dto.employee.EmployeeCreateRequest;
 import com.example.advjavaaltcheckpoint_3.dto.employee.EmployeeDto;
 import com.example.advjavaaltcheckpoint_3.services.EmployeeService;

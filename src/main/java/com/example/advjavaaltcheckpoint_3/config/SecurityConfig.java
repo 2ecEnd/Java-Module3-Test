@@ -1,7 +1,7 @@
 package com.example.advjavaaltcheckpoint_3.config;
 
-import com.example.advjavaaltcheckpoint_3.dto.employee.ApiResponse;
-import com.example.advjavaaltcheckpoint_3.dto.employee.ErrorMessage;
+import com.example.advjavaaltcheckpoint_3.dto.ApiResponse;
+import com.example.advjavaaltcheckpoint_3.dto.ErrorMessage;
 import lombok.RequiredArgsConstructor;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

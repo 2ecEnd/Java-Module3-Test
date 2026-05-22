@@ -1,7 +1,7 @@
 package com.example.advjavaaltcheckpoint_3.controllers;
 
 import com.example.advjavaaltcheckpoint_3.dto.auth.RegisterRequest;
-import com.example.advjavaaltcheckpoint_3.dto.employee.ApiResponse;
+import com.example.advjavaaltcheckpoint_3.dto.ApiResponse;
 import com.example.advjavaaltcheckpoint_3.services.AuthService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

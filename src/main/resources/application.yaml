@@ -20,3 +20,9 @@ spring doc:
     operations-sorter: method
     tags-sorter: alpha
     try-it-out-enabled: true
+
+scheduled:
+  rate:
+    random-user:
+      cron: "*/10 * * * * *"
+      enabled: true

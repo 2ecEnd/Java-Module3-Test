@@ -26,5 +26,5 @@ public class EmployeeCreateRequest {
     private LoginDto login;
 
     @NotNull
-    private DateOfBirthDto dateOfBirth;
+    private TimeData dateOfBirth;
 }

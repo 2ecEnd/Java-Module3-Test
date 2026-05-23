@@ -10,7 +10,7 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class DateOfBirthDto {
+public class TimeData {
     @NotNull
     private LocalDateTime date;
 

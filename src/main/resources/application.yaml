@@ -8,9 +8,19 @@ spring:
     password: postgres
   jpa:
     database-platform: org.hibernate.dialect.PostgreSQLDialect
-    show-sql: true
+    show-sql: false
     hibernate:
       ddl-auto: update
+  kafka:
+    bootstrap-servers: 192.168.0.167:9092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+
+    topic:
+      employee-data:
+        topic-id: employee.service.employeeData
+        group-id: employee_data
 
 spring doc:
   api-docs:
@@ -24,5 +34,6 @@ spring doc:
 scheduled:
   rate:
     random-user:
+      #cron: "0 0 12 * * *"
       cron: "*/10 * * * * *"
       enabled: true

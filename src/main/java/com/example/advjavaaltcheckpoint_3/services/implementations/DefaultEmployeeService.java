@@ -5,6 +5,7 @@ import com.example.advjavaaltcheckpoint_3.dto.employee.EmployeeDto;
 import com.example.advjavaaltcheckpoint_3.entities.employee.Employee;
 import com.example.advjavaaltcheckpoint_3.exceptions.EntityAlreadyExistsException;
 import com.example.advjavaaltcheckpoint_3.exceptions.EntityNotFoundException;
+import com.example.advjavaaltcheckpoint_3.kafka.EmployeeDtoProducer;
 import com.example.advjavaaltcheckpoint_3.mappers.EmployeeMapper;
 import com.example.advjavaaltcheckpoint_3.mappers.NameMapper;
 import com.example.advjavaaltcheckpoint_3.repositories.EmployeeRepository;
@@ -23,6 +24,7 @@ public class DefaultEmployeeService implements EmployeeService {
     private final EmployeeRepository employeeRepository;
     private final EmployeeMapper employeeMapper;
     private final NameMapper nameMapper;
+    private final EmployeeDtoProducer employeeDtoProducer;
 
     @Override
     public UUID createEmployee(EmployeeCreateRequest request) {
@@ -35,6 +37,8 @@ public class DefaultEmployeeService implements EmployeeService {
 
         Employee newEmployee = employeeMapper.createRequestToEntity(request);
         employeeRepository.save(newEmployee);
+
+        employeeDtoProducer.sendMessage(employeeMapper.entityToDto(newEmployee));
 
         return newEmployee.getId();
     }

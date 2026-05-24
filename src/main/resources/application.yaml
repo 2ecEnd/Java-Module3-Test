@@ -31,9 +31,24 @@ spring doc:
 scheduled:
   rate:
     random-user:
-      cron: "0 0 12 * * *"
-      #cron: "*/10 * * * * *"
+      #cron: "0 0 12 * * *"
+      cron: "*/10 * * * * *"
       enabled: true
     outbox:
       cron: "0 * * * * *"
       enabled: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+          - prometheus
+          - health
+          - env
+          - info
+          - beans
+          - mappings
+  metrics:
+    tags:
+      application: ${spring.application.name}

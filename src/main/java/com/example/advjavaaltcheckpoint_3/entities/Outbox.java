@@ -1,6 +1,5 @@
 package com.example.advjavaaltcheckpoint_3.entities;
 
-import com.example.advjavaaltcheckpoint_3.converters.EmployeeDtoAttributeConverter;
 import jakarta.persistence.*;
 import lombok.*;
 

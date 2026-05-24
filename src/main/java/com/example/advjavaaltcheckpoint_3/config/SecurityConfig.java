@@ -11,6 +11,7 @@ import org.springframework.security.config.Customizer;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configurers.AbstractHttpConfigurer;
 import org.springframework.security.config.http.SessionCreationPolicy;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.NoOpPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
@@ -26,16 +27,17 @@ public class SecurityConfig {
         http
                 .csrf(AbstractHttpConfigurer::disable)
                 .sessionManagement(session  ->
-                        session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
-                .authorizeHttpRequests(auth -> auth
+                        session.sessionCreationPolicy(SessionCreationPolicy.STATELESS)
+                ).authorizeHttpRequests(auth -> auth
                         .requestMatchers(HttpMethod.POST, "/employee").hasRole("ADMIN")
-                        .anyRequest().permitAll())
-                .httpBasic(Customizer.withDefaults())
+                        .anyRequest().permitAll()
+                ).httpBasic(Customizer.withDefaults())
                 .exceptionHandling(exception -> exception
-                        .authenticationEntryPoint(
-                                (request,
+                        .authenticationEntryPoint((
+                                request,
                                  response,
-                                 authException) -> {
+                                 authException
+                                ) -> {
                                     response.setContentType("application/json");
                                     response.setStatus(HttpStatus.UNAUTHORIZED.value());
                                     String json = objectMapper.writeValueAsString(
@@ -46,11 +48,11 @@ public class SecurityConfig {
                                     );
                                     response.getWriter().write(json);
                                 }
-                        )
-                        .accessDeniedHandler(
-                                (request,
+                        ).accessDeniedHandler((
+                                request,
                                  response,
-                                 accessDeniedException) -> {
+                                 accessDeniedException
+                                ) -> {
                                     response.setContentType("application/json");
                                     response.setStatus(HttpStatus.FORBIDDEN.value());
                                     String json = objectMapper.writeValueAsString(
@@ -69,6 +71,6 @@ public class SecurityConfig {
 
     @Bean
     public PasswordEncoder passwordEncoder() {
-        return NoOpPasswordEncoder.getInstance();
+        return new BCryptPasswordEncoder();
     }
 }

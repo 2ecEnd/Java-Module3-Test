@@ -6,7 +6,6 @@ import com.example.advjavaaltcheckpoint_3.entities.Outbox;
 import com.example.advjavaaltcheckpoint_3.entities.employee.Employee;
 import com.example.advjavaaltcheckpoint_3.exceptions.EntityAlreadyExistsException;
 import com.example.advjavaaltcheckpoint_3.exceptions.EntityNotFoundException;
-import com.example.advjavaaltcheckpoint_3.kafka.EmployeeDtoProducer;
 import com.example.advjavaaltcheckpoint_3.mappers.EmployeeMapper;
 import com.example.advjavaaltcheckpoint_3.mappers.NameMapper;
 import com.example.advjavaaltcheckpoint_3.repositories.EmployeeRepository;

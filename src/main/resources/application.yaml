@@ -31,8 +31,7 @@ spring doc:
 scheduled:
   rate:
     random-user:
-      #cron: "0 0 12 * * *"
-      cron: "*/10 * * * * *"
+      cron: "0 0 12 * * *"
       enabled: true
     outbox:
       cron: "0 * * * * *"

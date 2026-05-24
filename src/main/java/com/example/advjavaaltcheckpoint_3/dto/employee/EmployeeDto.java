@@ -26,9 +26,10 @@ public class EmployeeDto {
 
     @NotBlank
     private String email;
-
+    /*
     @NotNull
     private LoginDto login;
+    */
 
     @NotNull
     private TimeData dateOfBirth;

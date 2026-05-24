@@ -13,9 +13,6 @@ spring:
       ddl-auto: update
   kafka:
     bootstrap-servers: 192.168.0.167:9092
-    producer:
-      key-serializer: org.apache.kafka.common.serialization.StringSerializer
-      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
 
     topic:
       employee-data:
@@ -36,4 +33,7 @@ scheduled:
     random-user:
       #cron: "0 0 12 * * *"
       cron: "*/10 * * * * *"
+      enabled: true
+    outbox:
+      cron: "0 * * * * *"
       enabled: true

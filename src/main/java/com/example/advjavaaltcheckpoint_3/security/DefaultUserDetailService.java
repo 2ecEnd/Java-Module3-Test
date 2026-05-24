@@ -1,6 +1,6 @@
 package com.example.advjavaaltcheckpoint_3.security;
 
-import com.example.advjavaaltcheckpoint_3.entities.user.User;
+import com.example.advjavaaltcheckpoint_3.entities.User;
 import com.example.advjavaaltcheckpoint_3.exceptions.EntityNotFoundException;
 import com.example.advjavaaltcheckpoint_3.repositories.UserRepository;
 import lombok.RequiredArgsConstructor;

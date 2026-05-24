@@ -25,12 +25,12 @@ public class RandomEmployeeScheduler {
 
     @Scheduled(cron = "${scheduled.rate.random-user.cron}")
     public void createNewEmployee() {
-        log.info("Started");
+        log.info("Employee creating started");
         RandomUserResponse randomEmployeeDto = randomEmployeeFeign.getRandomUser();
         EmployeeCreateRequest employeeCreateRequest = employeeMapper.randomUserToCreateRequest(
                 randomEmployeeDto.getResults().get(0)
         );
         employeeService.createEmployee(employeeCreateRequest);
-        log.info("Employee Created");
+        log.info("Employee created");
     }
 }

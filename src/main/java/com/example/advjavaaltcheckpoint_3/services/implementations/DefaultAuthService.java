@@ -1,7 +1,7 @@
 package com.example.advjavaaltcheckpoint_3.services.implementations;
 
 import com.example.advjavaaltcheckpoint_3.dto.auth.RegisterRequest;
-import com.example.advjavaaltcheckpoint_3.entities.user.User;
+import com.example.advjavaaltcheckpoint_3.entities.User;
 import com.example.advjavaaltcheckpoint_3.exceptions.EntityAlreadyExistsException;
 import com.example.advjavaaltcheckpoint_3.mappers.UserMapper;
 import com.example.advjavaaltcheckpoint_3.repositories.UserRepository;

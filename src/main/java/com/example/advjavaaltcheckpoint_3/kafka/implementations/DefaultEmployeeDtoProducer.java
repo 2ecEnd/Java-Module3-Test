@@ -7,6 +7,10 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.kafka.core.KafkaTemplate;
 import org.springframework.stereotype.Component;
 
+import java.util.concurrent.ExecutionException;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.TimeoutException;
+
 @Component
 @RequiredArgsConstructor
 public class DefaultEmployeeDtoProducer implements EmployeeDtoProducer {
@@ -17,6 +21,15 @@ public class DefaultEmployeeDtoProducer implements EmployeeDtoProducer {
 
     @Override
     public void sendMessage(EmployeeDto data) {
-        kafkaTemplate.send(topicId, data);
+        try {
+            kafkaTemplate.send(topicId, data).get(10, TimeUnit.SECONDS);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+            throw new RuntimeException("Kafka send interrupted", e);
+        } catch (TimeoutException e) {
+            throw new RuntimeException("Kafka send timeout", e);
+        } catch (ExecutionException e) {
+            throw new RuntimeException("Kafka send failed", e.getCause());
+        }
     }
 }

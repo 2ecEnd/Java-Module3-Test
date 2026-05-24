@@ -1,6 +1,6 @@
 package com.example.advjavaaltcheckpoint_3.security;
 
-import com.example.advjavaaltcheckpoint_3.entities.user.User;
+import com.example.advjavaaltcheckpoint_3.entities.User;
 import lombok.RequiredArgsConstructor;
 import org.jspecify.annotations.Nullable;
 import org.springframework.security.core.GrantedAuthority;

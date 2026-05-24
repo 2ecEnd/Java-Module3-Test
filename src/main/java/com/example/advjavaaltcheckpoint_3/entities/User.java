@@ -1,4 +1,4 @@
-package com.example.advjavaaltcheckpoint_3.entities.user;
+package com.example.advjavaaltcheckpoint_3.entities;
 
 import com.example.advjavaaltcheckpoint_3.enums.Role;
 import jakarta.persistence.*;
